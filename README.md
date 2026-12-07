@@ -1,4 +1,4 @@
-# Hi, I'm GFrancV 👋
+# Hi, I'm GFrancV
 
 ### Software Developer | Free & Open Source Enthusiast
 
