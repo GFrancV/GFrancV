@@ -1,4 +1,9 @@
-# Hi, I'm GFrancV
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.svg">
+    <img src="assets/title-light.svg" alt="Hi, I'm GFrancV">
+  </picture>
+</h1>
 
 ### Software Developer | Free & Open Source Enthusiast
 
